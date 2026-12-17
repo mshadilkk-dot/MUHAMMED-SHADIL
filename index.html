@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhammed Shadil — Graphic Designer &amp; Video Editor</title>
+  <meta name="description" content="Portfolio of Muhammed Shadil — Graphic Designer, Video Editor, and Creative Visual Artist. Turning Creative Ideas Into Visual Experiences." />
+  <meta name="theme-color" content="#E65122" />
+
+  <!-- Editorial Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Subtle Page Entrance Curtain -->
+  <div class="page-curtain" aria-hidden="true">
+    <div class="page-curtain__inner">
+      <span class="page-curtain__mark">SHADIL®</span>
+    </div>
+  </div>
+
+  <!-- Mobile / Fullscreen Navigation Drawer -->
+  <div class="nav-drawer" id="navDrawer" aria-hidden="true">
+    <div class="nav-drawer__backdrop" data-close-drawer></div>
+    <div class="nav-drawer__panel" role="dialog" aria-modal="true" aria-label="Site navigation">
+      <div class="nav-drawer__header">
+        <span class="brand-wordmark">Shadil®</span>
+        <button class="icon-close" type="button" aria-label="Close navigation menu" data-close-drawer>
+          <span></span><span></span>
+        </button>
+      </div>
+      <nav class="nav-drawer__links" aria-label="Primary drawer navigation">
+        <a href="#home" data-close-drawer><span class="nav-idx">01</span> Home</a>
+        <a href="#about" data-close-drawer><span class="nav-idx">02</span> About</a>
+        <a href="#services" data-close-drawer><span class="nav-idx">03</span> Services</a>
+        <a href="#work" data-close-drawer><span class="nav-idx">04</span> Selected Works</a>
+        <a href="#skills" data-close-drawer><span class="nav-idx">05</span> Capabilities</a>
+        <a href="#contact" data-close-drawer><span class="nav-idx">06</span> Contact</a>
+      </nav>
+      <div class="nav-drawer__footer">
+        <p class="mono-label">CREATIVE VISUAL ARTIST</p>
+        <p class="nav-drawer__tagline">Turning Creative Ideas Into Visual Experiences.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       SECTION 1: HERO — VERMILION ARCHITECTURAL CANVAS
+       ===================================================================== -->
+  <header class="hero" id="home">
+    <!-- Subtle architectural registration grid & crosshairs -->
+    <div class="hero-grid" aria-hidden="true">
+      <div class="hero-grid__cols">
+        <span></span><span></span><span></span><span></span>
+      </div>
+      <div class="hero-grid__rows">
+        <span></span><span></span>
+      </div>
+      <div class="crosshair crosshair--tl">+</div>
+      <div class="crosshair crosshair--tc">+</div>
+      <div class="crosshair crosshair--tr">+</div>
+      <div class="crosshair crosshair--ml">+</div>
+      <div class="crosshair crosshair--mc">+</div>
+      <div class="crosshair crosshair--mr">+</div>
+      <div class="crosshair crosshair--bl">+</div>
+      <div class="crosshair crosshair--br">+</div>
+    </div>
+
+    <!-- Top Navigation Bar -->
+    <nav class="hero-nav container" aria-label="Main navigation">
+      <a href="#home" class="hero-nav__brand" id="navBrand">Shadil®</a>
+
+      <ul class="hero-nav__links">
+        <li><a href="#home" class="is-active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#work">Work<sup id="navWorkCount">(06)</sup></a></li>
+        <li><a href="#services">Services<sup id="navServiceCount">(08)</sup></a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <button class="hero-nav__menu-btn" type="button" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+
+    <!-- Monumental Ghosted Backdrop Typography -->
+    <div class="hero__watermark" aria-hidden="true" id="heroWatermark">SHADIL</div>
+
+    <!-- Hero Main Composition -->
+    <div class="hero__stage container">
+      <!-- Left Editorial Column -->
+      <div class="hero__left">
+        <div class="hero__identity-pill reveal-hero" style="--d: 0.08s">
+          <span class="asterisk" aria-hidden="true">✳</span>
+          <span id="heroBrandIdentity">CREATIVE VISUAL ARTIST</span>
+        </div>
+
+        <blockquote class="hero__quote reveal-hero" style="--d: 0.16s" id="heroQuote">
+          “TURNING CREATIVE IDEAS INTO VISUAL EXPERIENCES.”
+        </blockquote>
+
+        <div class="hero__title-block reveal-hero" style="--d: 0.24s">
+          <div class="hero__meta-row">
+            <span class="hero__year" id="heroYear">©2026</span>
+            <span class="hero__role" id="heroProfession">GRAPHIC DESIGNER &amp; VIDEO EDITOR</span>
+          </div>
+          <h1 class="hero__name" id="heroName">MUHAMMED<br />SHADIL</h1>
+        </div>
+
+        <div class="hero__actions reveal-hero" style="--d: 0.34s">
+          <a href="#work" class="btn btn--primary">
+            <span>Explore My Work</span>
+            <span class="btn__arrow" aria-hidden="true">→</span>
+          </a>
+          <a href="#contact" class="btn btn--glass">
+            <span>Let's Work Together</span>
+            <span class="btn__arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Center / Right Portrait Composition -->
+      <div class="hero__portrait-wrap reveal-hero" style="--d: 0.18s">
+        <div class="hero__portrait-frame">
+          <img
+            src="assets/images/hero-portrait.jpg"
+            alt="Muhammed Shadil — Graphic Designer and Video Editor"
+            id="heroPortrait"
+            class="hero__portrait-img"
+            loading="eager"
+          />
+          <div class="hero__portrait-vignette" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <!-- Floating Editorial Micro-Cards (Inspired by Reference Layout) -->
+      <aside class="hero__floats" aria-label="Featured highlight and quick contact">
+        <a href="#work" class="float-preview reveal-hero" style="--d: 0.38s">
+          <div class="float-preview__media">
+            <img src="assets/images/work-poster.jpg" alt="Featured visual direction preview" id="heroFeaturedImg" />
+          </div>
+          <div class="float-preview__footer">
+            <span class="float-preview__tag"><span class="asterisk">✳</span> <span id="heroFeaturedTag">FEATURED</span></span>
+            <span class="float-preview__label" id="heroFeaturedLabel">/Visual Direction</span>
+          </div>
+        </a>
+
+        <a href="#contact" class="float-cta reveal-hero" style="--d: 0.46s">
+          <div class="float-cta__avatar">
+            <img src="assets/images/hero-portrait.jpg" alt="" aria-hidden="true" id="heroMiniAvatar" />
+          </div>
+          <div class="float-cta__info">
+            <span class="float-cta__eyebrow">Let's Talk <span class="asterisk">✳</span></span>
+            <strong class="float-cta__name">Muhammed Shadil</strong>
+            <span class="float-cta__role">Graphic Designer &amp; Video Editor</span>
+          </div>
+          <span class="float-cta__arrow" aria-hidden="true">↗</span>
+        </a>
+      </aside>
+    </div>
+
+    <!-- Subtle Scroll Indicator Strip -->
+    <div class="hero__bottom-bar">
+      <div class="container hero__bottom-inner">
+        <span class="mono-label">GRAPHICS · POSTERS · BRANDING · CINEMATIC EDITS</span>
+        <a href="#about" class="scroll-cue">
+          <span>Scroll to explore</span>
+          <span aria-hidden="true">↓</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================================================================
+         SECTION 2: DISCIPLINES TICKER STRIP
+         =================================================================== -->
+    <section class="discipline-strip" aria-label="Core creative disciplines">
+      <div class="container discipline-strip__inner">
+        <span class="discipline-strip__lead">CREATIVE VISUAL ARTIST</span>
+        <div class="discipline-strip__items">
+          <span>✳ Graphic Design</span>
+          <span>✳ Poster &amp; Key Art</span>
+          <span>✳ Brand Identity</span>
+          <span>✳ Cinematic Video Editing</span>
+          <span>✳ Motion Graphics</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECTION 3: ABOUT ME (EDITORIAL BENTO + STORYTELLING)
+         =================================================================== -->
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <div class="eyebrow">
+            <span class="asterisk" aria-hidden="true">✳</span>
+            <span id="aboutEyebrow">ABOUT ME</span>
+          </div>
+          <h2 class="display-two-tone">
+            <span id="aboutHeadlineStart">CRAFTING VISUAL</span>
+            <span class="is-muted" id="aboutHeadlineMuted">STORIES WITH CLARITY &amp; IMPACT.</span>
+          </h2>
+        </div>
+
+        <div class="about__grid">
+          <!-- Left Editorial Pillars (Clean Bento Cards) -->
+          <div class="about__pillars" id="aboutPillars"></div>
+
+          <!-- Right Narrative & Studio Detail -->
+          <div class="about__narrative reveal-up">
+            <div class="about__story" id="aboutStory"></div>
+
+            <div class="about__signature-card">
+              <div class="about__sig-left">
+                <span class="mono-label">IDENTITY</span>
+                <h3>Muhammed Shadil</h3>
+                <p>Creative Visual Artist — Graphic Designer &amp; Video Editor</p>
+              </div>
+              <a href="#contact" class="btn btn--dark">
+                <span>Start a Conversation</span>
+                <span class="btn__arrow" aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECTION 4: MY CREATIVE SERVICES
+         =================================================================== -->
+    <section class="section section--tinted services" id="services">
+      <div class="container">
+        <div class="section-header section-header--split reveal-up">
+          <div>
+            <div class="eyebrow">
+              <span class="asterisk" aria-hidden="true">✳</span>
+              <span>MY CREATIVE SERVICES</span>
+            </div>
+            <h2 class="display-two-tone">
+              <span>DISCIPLINES BUILT</span>
+              <span class="is-muted">FOR VISUAL IMPACT.</span>
+            </h2>
+          </div>
+          <p class="section-lead">
+            From static brand systems and striking posters to rhythmic promotional cuts and cinematic films — every service is crafted with intention.
+          </p>
+        </div>
+
+        <div class="services__grid" id="servicesGrid"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECTION 5: MY SELECTED WORKS (FILTERABLE GALLERY)
+         =================================================================== -->
+    <section class="section works" id="work">
+      <div class="container">
+        <div class="section-header section-header--split reveal-up">
+          <div>
+            <div class="eyebrow">
+              <span class="asterisk" aria-hidden="true">✳</span>
+              <span>PORTFOLIO</span>
+            </div>
+            <h2 class="display-two-tone">
+              <span>SELECTED</span>
+              <span class="is-muted">WORKS.</span>
+            </h2>
+          </div>
+          <p class="section-lead">
+            Curated visual design, poster art, brand identities, and video editing showcases. Filter by discipline or open any project to inspect details.
+          </p>
+        </div>
+
+        <!-- Category Filter Bar -->
+        <div class="works__filters reveal-up" role="tablist" aria-label="Filter projects by category" id="workFilters"></div>
+
+        <!-- Gallery Grid -->
+        <div class="works__grid" id="worksGrid"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECTION 6: SKILLS & CAPABILITIES (NO INVENTED STATS/SOFTWARE)
+         =================================================================== -->
+    <section class="section section--dark-luxury skills" id="skills">
+      <div class="skills__glow" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-header section-header--split reveal-up">
+          <div>
+            <div class="eyebrow eyebrow--light">
+              <span class="asterisk" aria-hidden="true">✳</span>
+              <span id="skillsEyebrow">SKILLS &amp; CAPABILITIES</span>
+            </div>
+            <h2 class="display-two-tone display-two-tone--light">
+              <span id="skillsHeadlineStart">DISCIPLINES &amp;</span>
+              <span class="is-muted" id="skillsHeadlineMuted">CREATIVE CRAFT.</span>
+            </h2>
+          </div>
+          <p class="section-lead section-lead--light">
+            A balanced foundation across visual design and post-production — focused on composition, narrative rhythm, and refined execution.
+          </p>
+        </div>
+
+        <div class="skills__columns">
+          <div class="skills__column reveal-up">
+            <div class="skills__col-head">
+              <span class="mono-label mono-label--accent">01 / STATIC &amp; BRAND</span>
+              <h3>Graphic Design Capabilities</h3>
+            </div>
+            <ul class="skills__list" id="designSkillsList"></ul>
+          </div>
+
+          <div class="skills__column reveal-up">
+            <div class="skills__col-head">
+              <span class="mono-label mono-label--accent">02 / MOTION &amp; FILM</span>
+              <h3>Video Editing Capabilities</h3>
+            </div>
+            <ul class="skills__list" id="videoSkillsList"></ul>
+          </div>
+        </div>
+
+        <!-- Optional Custom Tools Container (renders automatically if populated in portfolio-data.js) -->
+        <div class="skills__tools-wrap" id="customToolsWrap" hidden>
+          <div class="skills__tools-head">
+            <span class="mono-label mono-label--accent">TOOLS &amp; STACK</span>
+          </div>
+          <div class="skills__tools-list" id="customToolsList"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECTION 7: CONTACT & COLLABORATION (INSPIRED BY DARK EMBER + FORM CARD)
+         =================================================================== -->
+    <section class="section contact" id="contact">
+      <div class="contact__ambient" aria-hidden="true"></div>
+      <div class="container">
+        <div class="contact__layout">
+          <!-- Left Floating White Editorial Inquiry Card (Reference-inspired) -->
+          <div class="contact-card reveal-up">
+            <div class="contact-card__banner">
+              <span>Muhammed Shadil®</span>
+              <span class="asterisk">✳</span>
+            </div>
+
+            <div class="contact-card__body">
+              <h3 class="contact-card__title">Reach Out to Me</h3>
+              <p class="contact-card__sub">Share your project idea, timeline, or collaboration inquiry.</p>
+
+              <form id="contactForm" class="contact-form" novalidate>
+                <div class="form-field">
+                  <label for="senderName">Full Name*</label>
+                  <input type="text" id="senderName" name="name" placeholder="Your name" required />
+                </div>
+
+                <div class="form-field">
+                  <label for="senderEmail">E-Mail*</label>
+                  <input type="email" id="senderEmail" name="email" placeholder="your@email.com" required />
+                </div>
+
+                <div class="form-field">
+                  <label for="projectScope">Project Discipline</label>
+                  <select id="projectScope" name="scope">
+                    <option value="Graphic Design">Graphic Design / Poster / Branding</option>
+                    <option value="Video Editing">Video Editing / Cinematic Edit</option>
+                    <option value="Motion Graphics">Social Media / Motion Graphics</option>
+                    <option value="Full Creative Package">Both Design &amp; Video Production</option>
+                  </select>
+                </div>
+
+                <div class="form-field">
+                  <label for="senderMessage">Message*</label>
+                  <textarea id="senderMessage" name="message" rows="3" placeholder="Tell me about your project..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn btn--submit">
+                  <span>SEND INQUIRY</span>
+                  <span class="btn__arrow" aria-hidden="true">↗</span>
+                </button>
+
+                <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+              </form>
+            </div>
+          </div>
+
+          <!-- Right Editorial Headline & Direct Social Channels -->
+          <div class="contact__info reveal-up">
+            <div class="eyebrow eyebrow--light">
+              <span class="asterisk" aria-hidden="true">✳</span>
+              <span id="contactEyebrow">LET'S COLLABORATE</span>
+            </div>
+
+            <h2 class="contact__headline" id="contactHeadline">
+              Have a Project in Mind? Let's Create Something Amazing.
+            </h2>
+
+            <p class="contact__subtext" id="contactSubtext">
+              Available for freelance graphic design, brand visuals, promotional cuts, and cinematic video editing collaborations.
+            </p>
+
+            <div class="contact__channels" id="contactChannels"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       FOOTER
+       ===================================================================== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="brand-wordmark brand-wordmark--light">Shadil®</span>
+        <p>Muhammed Shadil — Graphic Designer &amp; Video Editor · Creative Visual Artist</p>
+      </div>
+      <div class="footer__meta">
+        <a href="#home" class="footer__top-btn">Back to Top ↑</a>
+        <span class="mono-label">©2026 MUHAMMED SHADIL</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       PROJECT DETAIL LIGHTBOX MODAL
+       ===================================================================== -->
+  <div class="project-modal" id="projectModal" aria-hidden="true">
+    <div class="project-modal__backdrop" data-close-modal></div>
+    <div class="project-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="icon-close project-modal__close" type="button" aria-label="Close project preview" data-close-modal>
+        <span></span><span></span>
+      </button>
+
+      <div class="project-modal__media" id="modalMedia"></div>
+
+      <div class="project-modal__content">
+        <div class="project-modal__meta">
+          <span class="eyebrow"><span class="asterisk">✳</span> <span id="modalCategory"></span></span>
+          <span class="mono-label" id="modalYear"></span>
+        </div>
+        <h3 class="project-modal__title" id="modalTitle"></h3>
+        <p class="project-modal__summary" id="modalSummary"></p>
+        <div class="project-modal__tags" id="modalDeliverables"></div>
+        <div class="project-modal__actions" id="modalActions"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/portfolio-data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
